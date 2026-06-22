@@ -1,0 +1,13 @@
+dog_5@15000#male&brown
+cat_10@20000#female&white
+rabbit_3@1500#female&grey
+parrot_66@6000#male&green
+fish_4@1000#female&red
+donkey_9@15000#male&brown
+sparrow_8@80000#male&grey
+turtle_5@15000#male&lightgreen
+duck_1@15000#female&white
+goat_5@3500#male&brown
+horse_7@70000#male&black
+mouse_2@1000#male&white
+pigeon_5@1500#male&greydog_2@18000#female&black

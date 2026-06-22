@@ -1,0 +1,6 @@
+parrot_5@5000#male&green
+cat_2@7000#female&black
+rabbit_3@3000#male&white
+sparow_4@2000#female&white
+monkey_2@6000#male&brown
+dog_1@18000#female&black
